@@ -6,7 +6,7 @@ function checkAnswer (){
     let selectedOption = document.querySelector('input[name="quiz"]:checked');
    let  userAnswer=selectedOption ? selectedOption.value:null;
  //Compare the User's answer with the correct answer
-   if(userAnswer ===correctAnswer){
+   if (userAnswer === correctAnswer){
     feedback.textContent ="Correct! Well done.";
 
    }else{
